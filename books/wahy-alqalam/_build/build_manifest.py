@@ -44,5 +44,5 @@ manifest = {
 }
 out = os.path.join(book_dir, 'manifest.json')
 json.dump(manifest, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
-print(json.dumps({k: v for k, v in manifest.items() if k != 'pages'}, ensure_ascii=False))
+print(json.dumps({k: (f'{len(v)} pages' if k == 'missing_pages' else v) for k, v in manifest.items() if k != 'pages'}, ensure_ascii=False))
 print('entries:', len(entries), '->', out)
