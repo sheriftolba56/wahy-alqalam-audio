@@ -7,23 +7,13 @@
   "style": "Warm, measured classical Arabic narration in clear fusha, the way a cultivated reader reads a beloved book aloud to a friend: unhurried, soft resonance, letting the rhythm of the sentences land. No preaching, no melodrama.",
   "format": "mp3 mono 48kbps",
   "total_pages": 1719,
-  "recorded_pages": 259,
+  "recorded_pages": 269,
   "missing_pages": [
-    252,
-    253,
-    256,
-    257,
     263,
     264,
-    265,
-    266,
     267,
     268,
-    269,
-    270,
     271,
-    272,
-    273,
     274,
     275,
     276,
@@ -1470,8 +1460,8 @@
     1718,
     1719
   ],
-  "total_duration_sec": 27173.18,
-  "total_bytes": 163187463,
+  "total_duration_sec": 28238.54,
+  "total_bytes": 169585305,
   "pages": [
     {
       "page": 1,
@@ -3231,6 +3221,20 @@
       "bytes": 666525
     },
     {
+      "page": 252,
+      "file": "pages/page-0252.mp3",
+      "duration_sec": 126.24,
+      "duration": "2:06.24",
+      "bytes": 757965
+    },
+    {
+      "page": 253,
+      "file": "pages/page-0253.mp3",
+      "duration_sec": 114.6,
+      "duration": "1:54.60",
+      "bytes": 688125
+    },
+    {
       "page": 254,
       "file": "pages/page-0254.mp3",
       "duration_sec": 106.8,
@@ -3243,6 +3247,20 @@
       "duration_sec": 118.8,
       "duration": "1:58.80",
       "bytes": 713325
+    },
+    {
+      "page": 256,
+      "file": "pages/page-0256.mp3",
+      "duration_sec": 121.2,
+      "duration": "2:01.20",
+      "bytes": 727725
+    },
+    {
+      "page": 257,
+      "file": "pages/page-0257.mp3",
+      "duration_sec": 114.76,
+      "duration": "1:54.76",
+      "bytes": 689133
     },
     {
       "page": 258,
@@ -3278,6 +3296,48 @@
       "duration_sec": 56.64,
       "duration": "0:56.64",
       "bytes": 340365
+    },
+    {
+      "page": 265,
+      "file": "pages/page-0265.mp3",
+      "duration_sec": 107.68,
+      "duration": "1:47.68",
+      "bytes": 646653
+    },
+    {
+      "page": 266,
+      "file": "pages/page-0266.mp3",
+      "duration_sec": 106.04,
+      "duration": "1:46.04",
+      "bytes": 636861
+    },
+    {
+      "page": 269,
+      "file": "pages/page-0269.mp3",
+      "duration_sec": 85.12,
+      "duration": "1:25.12",
+      "bytes": 511293
+    },
+    {
+      "page": 270,
+      "file": "pages/page-0270.mp3",
+      "duration_sec": 136.12,
+      "duration": "2:16.12",
+      "bytes": 817293
+    },
+    {
+      "page": 272,
+      "file": "pages/page-0272.mp3",
+      "duration_sec": 65.56,
+      "duration": "1:05.56",
+      "bytes": 393933
+    },
+    {
+      "page": 273,
+      "file": "pages/page-0273.mp3",
+      "duration_sec": 88.04,
+      "duration": "1:28.04",
+      "bytes": 528861
     },
     {
       "page": 1578,
