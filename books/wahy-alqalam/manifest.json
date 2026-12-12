@@ -7,21 +7,10 @@
   "style": "Warm, measured classical Arabic narration in clear fusha, the way a cultivated reader reads a beloved book aloud to a friend: unhurried, soft resonance, letting the rhythm of the sentences land. No preaching, no melodrama.",
   "format": "mp3 mono 48kbps",
   "total_pages": 1719,
-  "recorded_pages": 74,
+  "recorded_pages": 85,
   "missing_pages": [
-    74,
-    75,
-    76,
-    77,
     78,
     79,
-    80,
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
     87,
     88,
     89,
@@ -1655,8 +1644,8 @@
     1718,
     1719
   ],
-  "total_duration_sec": 7647.74,
-  "total_bytes": 45928770,
+  "total_duration_sec": 8706.82,
+  "total_bytes": 52289841,
   "pages": [
     {
       "page": 1,
@@ -2168,6 +2157,83 @@
       "duration_sec": 88.44,
       "duration": "1:28.44",
       "bytes": 531165
+    },
+    {
+      "page": 74,
+      "file": "pages/page-0074.mp3",
+      "duration_sec": 100.76,
+      "duration": "1:40.76",
+      "bytes": 605181
+    },
+    {
+      "page": 75,
+      "file": "pages/page-0075.mp3",
+      "duration_sec": 98.44,
+      "duration": "1:38.44",
+      "bytes": 591213
+    },
+    {
+      "page": 76,
+      "file": "pages/page-0076.mp3",
+      "duration_sec": 95.24,
+      "duration": "1:35.24",
+      "bytes": 572061
+    },
+    {
+      "page": 77,
+      "file": "pages/page-0077.mp3",
+      "duration_sec": 102.2,
+      "duration": "1:42.20",
+      "bytes": 613821
+    },
+    {
+      "page": 80,
+      "file": "pages/page-0080.mp3",
+      "duration_sec": 82.68,
+      "duration": "1:22.68",
+      "bytes": 496605
+    },
+    {
+      "page": 81,
+      "file": "pages/page-0081.mp3",
+      "duration_sec": 96.32,
+      "duration": "1:36.32",
+      "bytes": 578541
+    },
+    {
+      "page": 82,
+      "file": "pages/page-0082.mp3",
+      "duration_sec": 91.12,
+      "duration": "1:31.12",
+      "bytes": 547293
+    },
+    {
+      "page": 83,
+      "file": "pages/page-0083.mp3",
+      "duration_sec": 118.16,
+      "duration": "1:58.16",
+      "bytes": 709581
+    },
+    {
+      "page": 84,
+      "file": "pages/page-0084.mp3",
+      "duration_sec": 83.6,
+      "duration": "1:23.60",
+      "bytes": 502221
+    },
+    {
+      "page": 85,
+      "file": "pages/page-0085.mp3",
+      "duration_sec": 93.52,
+      "duration": "1:33.52",
+      "bytes": 561693
+    },
+    {
+      "page": 86,
+      "file": "pages/page-0086.mp3",
+      "duration_sec": 97.04,
+      "duration": "1:37.04",
+      "bytes": 582861
     },
     {
       "page": 1578,
