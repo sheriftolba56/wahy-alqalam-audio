@@ -7,9 +7,8 @@
   "style": "Warm, measured classical Arabic narration in clear fusha, the way a cultivated reader reads a beloved book aloud to a friend: unhurried, soft resonance, letting the rhythm of the sentences land. No preaching, no melodrama.",
   "format": "mp3 mono 48kbps",
   "total_pages": 1719,
-  "recorded_pages": 54,
+  "recorded_pages": 55,
   "missing_pages": [
-    2,
     21,
     22,
     26,
@@ -1675,8 +1674,8 @@
     1718,
     1719
   ],
-  "total_duration_sec": 5305.86,
-  "total_bytes": 31866174,
+  "total_duration_sec": 5419.34,
+  "total_bytes": 32547675,
   "pages": [
     {
       "page": 1,
@@ -1684,6 +1683,13 @@
       "duration_sec": 85.64,
       "duration": "1:25.64",
       "bytes": 514461
+    },
+    {
+      "page": 2,
+      "file": "pages/page-0002.mp3",
+      "duration_sec": 113.48,
+      "duration": "1:53.48",
+      "bytes": 681501
     },
     {
       "page": 3,
